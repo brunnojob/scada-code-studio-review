@@ -1,4 +1,4 @@
 date=2026-11-28
-seq=8
-ts=1795875058
-scope=plc-parser
+seq=9
+ts=1795875063
+scope=modbus
