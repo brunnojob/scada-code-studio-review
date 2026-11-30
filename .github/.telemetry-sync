@@ -1,4 +1,4 @@
 date=2026-11-30
-seq=1000
-ts=1796015960
-scope=plc-parser
+seq=1001
+ts=1796015963
+scope=tag-inspector
