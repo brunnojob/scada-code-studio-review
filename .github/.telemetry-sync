@@ -1,4 +1,4 @@
 date=2026-11-30
-seq=85
-ts=1796007824
-scope=plc-parser
+seq=86
+ts=1796007825
+scope=ui-ast
