@@ -1,4 +1,4 @@
 date=2026-12-01
-seq=32
-ts=1796144826
-scope=modbus
+seq=33
+ts=1796144872
+scope=tag-inspector
