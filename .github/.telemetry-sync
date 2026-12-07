@@ -1,4 +1,4 @@
 date=2026-12-07
-seq=365
-ts=1796613345
-scope=modbus
+seq=366
+ts=1796613347
+scope=ui-ast
